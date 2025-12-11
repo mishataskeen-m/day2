@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="blood.css">
+</head>
+<body>
+    <div class="form">
+        <h2>BLOOD DONATION</h2>
+        <input type="text" id="name" placeholder="Enter your name">
+        <input type="number" id="age" placeholder="Enter your age">
+        <input type="text" id="bloodgroup" placeholder="Enter blood group">
+        <input type="text" id="number" placeholder="Enter Ph. Number">
+        <input type="text" id="email" placeholder="Enter Email">
+        <button onclick="donate()">Submit</button>
+        <p id="par"></p>
+    </div>
+    <script>
+        function donate(){
+            var age=document.getElementById("age").value;
+            var resultText="";
+            if(age>=18){
+                resultText="Eligible to donate";
+            }
+            else{
+                resultText="not eligible";
+            }
+            var resultPara=document1.getElementById("par");
+            resultPara.innerHTML=resultText;
+        }
+    </script>
+    
+</body>
+</html>

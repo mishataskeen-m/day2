@@ -1,0 +1,35 @@
+#box1{
+    height:50px;
+    width:50px;
+    border:2px solid black;
+    padding:5px;
+    margin:5px;
+    background-color: brown;
+}
+#box2{
+    height:50px;
+    width:50px;
+    border:2px solid black;
+    padding:5px;
+    margin:5px;
+    background-color: aqua;
+}
+#box3{
+    height:50px;
+    width:50px;
+    border:2px solid black;
+    padding:5px;
+    margin:5px;
+    background-color: violet;
+}
+.container{
+    display:flex;
+    /*flex-direction:row-reverse;*/
+    justify-content:center;
+    align-items:center;
+}
+#box1:hover{
+    background-color: red;
+    box-shadow: red;
+    
+}

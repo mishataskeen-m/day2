@@ -1,0 +1,30 @@
+div{
+    float:center;
+}
+.card{
+    height: 350px;
+    width: 200px;
+    padding:5px;
+    margin: 5px;
+    border:2px solid black;
+    background-color: rgb(0, 179, 255);
+    box-shadow:inset 0px 0px 50px rgb(193, 198, 120);
+    
+}
+img{
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    object-fit:cover;
+}
+body{
+    text-align:center;
+}
+h2{
+    background-color: aliceblue;
+}
+#box1.hover{
+    background-color: red;
+    border-radius: 20%;
+    
+}

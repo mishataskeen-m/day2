@@ -1,0 +1,40 @@
+#box1{
+    height:50px;
+    width:50px;
+    border:2px solid black;
+    padding:5px;
+    margin:5px;
+    background-color: red;
+    position:fixed;
+}
+#box2{
+    height:100px;
+    width:100px;
+    border:2px solid black;
+    padding:5px;
+    margin:5px;
+    background-color: purple;
+    border-radius: 50%;
+    float:none;
+    position:relative;
+}
+#box3{
+    height:100px;
+    width:100px;
+    border:2px solid black;
+    padding:5px;
+    margin:5px;
+    background-color: green;
+    border-radius: 50%;
+    float:none;
+}
+#div1{
+    height:70px;
+    width:70px;
+    border:2px solid black;
+}
+#div2{
+    height:70px;
+    width:70px;
+    border:2px solid black;
+}

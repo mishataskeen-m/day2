@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            background-color: bisque;
+            padding: 20px;
+            text-align: center;
+        }
+        button{
+            background-color: rgb(221, 202, 238);
+            border-radius: 2px;
+        }
+        div{
+            width: 500px;
+            height: 250px;
+            backdrop-filter: blur(30px);
+            background-color:white;
+            border:1px solid black;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-radius: 20px;
+            position: fixed;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Exam Predictor</h2>
+        <input type="text" id="name" placeholder="Enter your name">
+        <button onclick="exam()">Check Result</button>
+        <p id="result"></p>
+    </div>
+    
+    
+    <script>
+        function exam(){
+            var name=document.getElementById("name").value;
+            var marks=Math.floor(Math.random()*100);
+            /*var par=getElementById("par");*/
+            var resultText="";
+            var resultClass="";
+            if(marks<35){
+                resultText=name+"has FAILED tha test";
+                resultClass="fail";
+            }
+            else{
+                resultClass="pass";
+                if(marks>80){
+                    resultText=name+"passed with distinction";
+                }
+                else if(marks>=75){
+                    resultText=name+"passed with first class";
+                }
+                else if(marks>=50){
+                    resultText=name+"passed with second class";
+                }
+                else{
+                    resultText=name+"just passed";
+                }
+            }
+            /*par.innerHTML="The marks"+name+"is going to score is"+marks*/
+        var resultPara=document1.getElementById("result");
+        resultPara.innerHTML=resultText;
+        resultPara.className=resultClass;
+        }
+    </script>
+    
+</body>
+</html>
